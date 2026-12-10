@@ -6,7 +6,7 @@ const defaultMigrationsOptions = {
   dryRun: false,
   dir: resolve(process.cwd(), "infra", "migrations"),
   direction: "up",
-  verbose: true,
+  log: () => {},
   migrationsTable: "pgmigrations", // Nome da tabela onde as migrações serão registradas
 };
 
