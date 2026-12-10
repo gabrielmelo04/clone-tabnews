@@ -41,7 +41,7 @@ describe("POST /api/v1/users", () => {
     });
 
     test("With duplicate 'email'", async () => {
-      const reponse1 = await fetch("http://localhost:3000/api/v1/users", {
+      await fetch("http://localhost:3000/api/v1/users", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -78,7 +78,7 @@ describe("POST /api/v1/users", () => {
     });
 
     test("With duplicate 'username'", async () => {
-      const reponse1 = await fetch("http://localhost:3000/api/v1/users", {
+      await fetch("http://localhost:3000/api/v1/users", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
